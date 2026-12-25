@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Sohel Qureshi, web developer</title>
+<meta name="claude:search" content="Developer portfolio of Sohel Qureshi, a full-stack web developer. Opens with a working model of a chat app that shows a message travelling from browser to server to database, then seven projects with screenshots, a clickable FinBowl demo, skills and contact. White, black and concrete grey with one yellow highlight. Also called a personal website or online resume.">
+<meta name="description" content="Sohel Qureshi is a full-stack web developer working with React, Node.js, Express, MongoDB and SQL. See seven projects with code and screenshots.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffe600'/%3E%3Ctext x='16' y='23' font-family='sans-serif' font-weight='700' font-size='19' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#000,#f4f4f1);--soft:light-dark(#4b4b47,#b9b9b2);--plane:light-dark(#d8d8d4,#2f2f2d);--card:light-dark(#fff,#1a1a19);--line:light-dark(#b4b4ae,#50504c);--hit:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,48px)}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{font-weight:500;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(32px,4vw,46px)}h3{font-size:clamp(24px,2.4vw,30px)}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+button,input{font:inherit;color:inherit}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;background:var(--ink);color:var(--bg);border:1px solid var(--ink);text-decoration:none;cursor:pointer}
+.btn.alt{background:none;color:var(--ink)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+img{display:block;width:100%;height:auto}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:14px}
+.top b{font-weight:600}.top nav{display:flex;gap:clamp(14px,3vw,32px)}.top nav a{text-decoration:none;padding-block:10px}.top nav a:hover{text-decoration:underline}
+.intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 64px;align-items:end;padding-block:clamp(28px,5vw,64px) clamp(28px,4vw,48px)}
+h1{font-size:clamp(36px,5vw,52px)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.model{background:var(--plane);padding-block:clamp(24px,3.4vw,44px)}
+.rig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,3.5vw,52px);align-items:stretch}
+.cl{background:var(--card);display:flex;flex-direction:column;height:360px}
+.cl header{padding:12px 16px;border-bottom:1px solid var(--line);font-weight:600}
+.cl ul{flex:1;overflow:auto;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.cl li{max-width:86%;padding:6px 12px;background:var(--plane);align-self:flex-start;overflow-wrap:anywhere;font-size:16px;line-height:1.4}
+.cl li.me{align-self:flex-end;background:var(--ink);color:var(--bg)}
+.cl form{display:flex;border-top:1px solid var(--line)}
+.cl input{flex:1;border:0;background:none;padding:0 16px;height:50px;font-size:16px;border-radius:0}
+.cl form button{border:0;background:none;font-weight:600;padding:0 16px;cursor:pointer}
+.cl input:focus-visible,.cl form button:focus-visible{outline-offset:-3px}
+.srv{display:flex;flex-direction:column;justify-content:space-between;gap:6px}
+.srv li{flex:1;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--ink);padding:6px 16px;transition:background .15s}
+.srv b{font-weight:600;line-height:1.3}.srv span{font-size:15px;line-height:1.35}
+.srv li.on{background:var(--hit);color:#000}
+.cap{margin-top:20px;font-size:15px;max-width:76ch}
+@media(max-width:820px){.intro{grid-template-columns:minmax(0,1fr)}.rig{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.srv{grid-column:1/-1;grid-row:2}.cl{height:250px}.srv li{padding-block:8px}}
+@media(max-width:480px){.cl input{padding-inline:10px}.cl form button{padding-inline:10px}.cl ul{padding-inline:10px}}
+</style>
+<header class="w top"><b>Sohel Qureshi</b><nav aria-label="Sections"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
+<main>
+<div class="w intro">
+ <h1>I build web apps, from the screen to the database</h1>
+ <div><p>I’m Sohel Qureshi, a software developer working across frontend and backend. I mostly write React on one side and Node.js on the other.</p>
+ <div class="acts"><a class="btn" href="#projects">See projects</a><a class="btn alt" href="https://github.com/Sohel0502" target="_blank" rel="noopener">GitHub</a></div></div>
+</div>
+<section class="model" aria-label="Working model of a chat app"><div class="w">
+ <div class="rig">
+  <div class="cl" data-n="Aarav"><header>Aarav’s browser</header><ul aria-live="polite"></ul><form><input id="msg-a" aria-label="Message from Aarav" placeholder="Type a message" maxlength="120" autocomplete="off"><button>Send</button></form></div>
+  <ul class="srv">
+   <li><b>message:send</b><span>React client emits over a WebSocket</span></li>
+   <li><b>chatSocket</b><span>Socket.io handler picks it up</span></li>
+   <li><b>messageService</b><span>Checks the name and text</span></li>
+   <li><b>SQLite</b><span>Saves it, so history survives a refresh</span></li>
+   <li><b>message:new</b><span>Broadcast to everyone online</span></li>
+  </ul>
+  <div class="cl" data-n="Priya"><header>Priya’s browser</header><ul></ul><form><input id="msg-b" aria-label="Message from Priya" placeholder="Type a message" maxlength="120" autocomplete="off"><button>Send</button></form></div>
+ </div>
+ <p class="cap">Send a message from either side to follow it through the server. This is a slowed-down model of my <a href="#chat">realtime chat app</a>, running only in this page.</p>
+</div></section>
+
+<style>
+#projects{padding-block:clamp(56px,8vw,104px) 0}
+#projects>h2{margin-bottom:clamp(28px,4vw,48px)}
+.big{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-bottom:clamp(56px,7vw,96px)}
+.shot{background:var(--plane);padding:clamp(14px,2.6vw,36px)}
+.kind{color:var(--soft);font-size:16px;margin-top:6px}
+.big p.d,.sm p.d{margin-top:14px}
+.big ul{margin-top:14px}.big li{padding:9px 0;border-top:1px solid var(--line)}
+.use{margin-top:14px;font-size:16px;color:var(--soft)}
+.links{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin-top:18px}.links a:not(.btn){padding-block:9px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,6vw,72px) clamp(24px,4vw,56px)}
+.sm .shot{margin-bottom:22px;aspect-ratio:16/10;display:grid;align-items:center;overflow:hidden;padding:clamp(14px,2vw,28px)}
+.sm img{height:100%;object-fit:cover;object-position:top}
+.sm img.fit{object-fit:contain;object-position:center}
+.term{background:#000;color:#f4f4f1;margin:0;padding:clamp(12px,1.6vw,22px);height:100%;font:clamp(11.5px,1.05vw,14px)/1.5 ui-monospace,Consolas,monospace;overflow:auto;white-space:pre}
+@media(max-width:820px){.big,.two{grid-template-columns:minmax(0,1fr)}}
+dialog{width:min(1500px,96vw);height:94vh;max-width:none;max-height:none;padding:0;border:0;background:var(--bg);color:var(--ink)}
+dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#000b}
+dialog header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px 8px 8px 18px}
+dialog iframe{flex:1;border:0;width:100%;background:#fff}
+</style>
+<section id="projects" class="w"><h2>Projects</h2>
+
+<article class="big" id="chat"><div class="shot"><img src="img/chat.webp" width="1200" height="750" alt="Chat window between two users with an online list and a typing indicator"></div>
+<div><h3>Realtime chat app</h3><p class="kind">Full stack, 2026</p>
+<p class="d">A chat room where messages arrive instantly and are still there after a refresh or a server restart.</p>
+<ul><li>Typing indicator and live online list over Socket.io</li><li>REST endpoints to send messages and fetch history</li><li>Server split into routes, controllers, services and a data layer</li></ul>
+<p class="use">React, Vite, Node.js, Express, Socket.io, SQLite</p>
+<p class="links"><a href="https://github.com/Sohel0502/realtime-chat-app" target="_blank" rel="noopener">Chat app code</a></p></div></article>
+
+<article class="big" id="finbowl"><div class="shot"><img src="img/finbowl.webp" width="1280" height="800" loading="lazy" alt="FinBowl disbursement screen with summary tiles and a table of loans"></div>
+<div><h3>FinBowl loan disbursement</h3><p class="kind">Frontend, 2026</p>
+<p class="d">Three connected screens for a loan team, built from a Figma design: a disbursement table, an add-loan form and a loan detail page.</p>
+<ul><li>Sorting, search and pagination, with no UI library</li><li>Loading, error and empty states, including retry</li><li>Adapts from wide desktop down to about 400px</li></ul>
+<p class="use">React, Vite, CSS Modules</p>
+<p class="links"><a class="btn" id="demo" href="finbowl/index.html">Try the demo</a><a href="https://github.com/Sohel0502/finbowl-disbursement" target="_blank" rel="noopener">FinBowl code</a></p></div></article>
+
+<article class="big" id="pixelvista"><div class="shot"><img src="img/pixelvista.webp" width="840" height="525" loading="lazy" alt="PixelVista sign-up form with a choice of buyer or seller account"></div>
+<div><h3>PixelVista photo marketplace</h3><p class="kind">Full stack, 2024</p>
+<p class="d">A site where photographers sell images and buyers pay for them, with a separate dashboard for each.</p>
+<ul><li>Razorpay checkout, with payment signatures verified on the server</li><li>Login with access and refresh tokens and hashed passwords</li><li>Buyer and seller roles, search, favourites and order history</li></ul>
+<p class="use">React, Redux Toolkit, Tailwind CSS, GSAP, Node.js, Express, MongoDB</p>
+<p class="links"><a href="https://github.com/Sohel0502/PixelVista" target="_blank" rel="noopener">PixelVista code</a></p></div></article>
+
+<div class="two">
+<article class="sm"><div class="shot"><img src="img/voting.webp" width="1280" height="800" loading="lazy" alt="Home page of the Decentralized Digital Electoral voting app"></div>
+<h3>Decentralized Digital Electoral</h3><p class="kind">Full stack and blockchain, 2024</p>
+<p class="d">A voting web app where votes are counted by a Solidity smart contract that rejects a second vote from the same address. It has voter sign-up and verification, plus an admin area for voters and results.</p>
+<p class="use">React, Node.js, Express, MongoDB, Solidity, Web3.js</p>
+<p class="links"><a href="https://github.com/Sohel0502/Decentralized-Digital-Electoral" target="_blank" rel="noopener">Voting app code</a></p></article>
+
+<article class="sm"><div class="shot"><pre class="term" tabindex="0" aria-label="Example output of the trading bot">$ python cli.py --symbol BTCUSDT \
+    --side BUY --type MARKET --quantity 0.001
+
+  ORDER RESPONSE
+  orderId     : 4012345678
+  symbol      : BTCUSDT
+  side        : BUY
+  status      : FILLED
+  executedQty : 0.001
+
+[SUCCESS] Order placed successfully.</pre></div>
+<h3>Binance futures testnet bot</h3><p class="kind">Python command line tool, 2026</p>
+<p class="d">Places market, limit and stop-limit orders on Binance’s practice exchange. It signs its own API requests, checks input before sending, and logs every request and error. The output above is an example.</p>
+<p class="use">Python, REST API, HMAC-SHA256 signing</p>
+<p class="links"><a href="https://github.com/Sohel0502/binance-futures-testnet-bot" target="_blank" rel="noopener">Trading bot code</a></p></article>
+
+<article class="sm"><div class="shot"><img class="fit" src="img/powerbi.webp" width="1280" height="704" loading="lazy" alt="Power BI report page showing customers, orders, profit by segment and discount effect"></div>
+<h3>E-commerce sales dashboard</h3><p class="kind">Data analysis, 2026</p>
+<p class="d">A three-page Power BI report for a beauty and personal care retailer. It covers sales and profit against the previous year, five world markets, and how discounts affect margin.</p>
+<p class="use">Power BI, DAX, Power Query</p>
+<p class="links"><a href="https://github.com/Sohel0502/E-Commerce-Sales-Dashboard-in-Power-BI" target="_blank" rel="noopener">Dashboard files</a></p></article>
+
+<article class="sm"><div class="shot"><img src="img/hospital.webp" width="1200" height="750" loading="lazy" alt="Hospital Bed Provider page with a searchable list of hospitals by area"></div>
+<h3>Hospital Bed Provider</h3><p class="kind">Full stack, 2024</p>
+<p class="d">A site for finding a hospital by name or area, checking how many beds are free and submitting a patient booking. An early project, built with server-rendered Java pages.</p>
+<p class="use">Java, JSP, Servlets, MySQL, HTML, CSS, JavaScript</p>
+<p class="links"><a href="https://github.com/Sohel0502/Hospital-Bed-Provider" target="_blank" rel="noopener">Hospital app code</a></p></article>
+</div></section>
+
+<style>
+#skills{background:var(--plane);margin-top:clamp(64px,9vw,120px);padding-block:clamp(52px,7vw,92px)}
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(20px,3vw,40px);margin-top:clamp(28px,4vw,48px)}
+.sk h3{font-size:24px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.sk li{padding:10px 0;border-bottom:1px solid var(--line);line-height:1.35}.sk span{display:block;font-size:15px;color:var(--soft)}
+@media(max-width:940px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.sk{grid-template-columns:minmax(0,1fr)}}
+#contact{padding-block:clamp(56px,8vw,104px)}
+#contact p{margin-top:16px;max-width:56ch}
+.who{display:flex;flex-wrap:wrap;gap:20px 64px;margin-top:28px}.who dt{color:var(--soft);font-size:16px}.who dd{font-size:clamp(24px,2.4vw,30px);line-height:1.3}
+</style>
+<section id="skills"><div class="w"><h2>Skills, and where I used them</h2><div class="sk">
+<div><h3>Frontend</h3><ul><li>React<span>Chat, FinBowl, PixelVista, voting app</span></li><li>JavaScript, HTML, CSS<span>Every web project here</span></li><li>Redux Toolkit<span>PixelVista</span></li><li>Tailwind CSS, CSS Modules<span>PixelVista, FinBowl</span></li></ul></div>
+<div><h3>Backend</h3><ul><li>Node.js, Express<span>Chat, PixelVista, voting app</span></li><li>Socket.io<span>Chat</span></li><li>JWT login, bcrypt<span>PixelVista, voting app</span></li><li>Java, JSP, Servlets<span>Hospital Bed Provider</span></li></ul></div>
+<div><h3>Databases</h3><ul><li>MongoDB, Mongoose<span>PixelVista, voting app</span></li><li>SQLite<span>Chat</span></li><li>MySQL<span>Hospital Bed Provider</span></li></ul></div>
+<div><h3>Also</h3><ul><li>Python<span>Trading bot</span></li><li>Razorpay payments<span>PixelVista</span></li><li>Solidity, Web3.js<span>Voting app</span></li><li>Power BI, DAX<span>Sales dashboard</span></li></ul></div>
+</div></div></section>
+<section id="contact" class="w"><h2>Contact</h2><p>I’m looking for software developer, frontend, backend and full-stack roles.</p>
+<dl class="who"><div><dt>Name</dt><dd>Sohel Qureshi</dd></div><div><dt>Phone</dt><dd><a href="tel:+919987504771">9987504771</a></dd></div></dl></section>
+</main>
+<dialog id="dlg" aria-label="FinBowl demo"><header><b>FinBowl demo, with sample data</b><button class="btn" id="shut">Close demo</button></header></dialog>
+<script>
+{
+const cls=[...document.querySelectorAll('.cl')],steps=[...document.querySelectorAll('.srv li')];
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const show=(from,text)=>cls.forEach(c=>{const l=document.createElement('li');l.textContent=text;if(c.dataset.n===from)l.className='me';const u=c.querySelector('ul');u.append(l);u.scrollTop=u.scrollHeight});
+const queue=[];let busy=false;
+async function run(){
+  if(busy)return;busy=true;
+  while(queue.length){const [n,t]=queue.shift();
+    for(const s of steps){s.classList.add('on');await wait(420);if(s!==steps[4])s.classList.remove('on')}
+    show(n,t);await wait(500);steps[4].classList.remove('on')}
+  busy=false}
+show('Aarav','Is the new build up?');show('Priya','Yes, just deployed it');
+cls.forEach(c=>c.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const i=c.querySelector('input'),t=i.value.trim();if(!t){i.focus();return}i.value='';queue.push([c.dataset.n,t]);run()}));
+setTimeout(()=>{queue.push(['Aarav','Great, testing it now']);run()},1200);
+const d=document.getElementById('dlg');
+document.getElementById('demo').addEventListener('click',e=>{if(!d.showModal||e.ctrlKey||e.metaKey)return;e.preventDefault();if(!d.querySelector('iframe')){const f=document.createElement('iframe');f.src='finbowl/index.html';f.title='FinBowl demo';d.append(f)}d.showModal()});
+document.getElementById('shut').addEventListener('click',()=>d.close());
+}
+</script>
+</body></html>
